@@ -135,3 +135,8 @@ http://45.5.118.152:8000/play/a08f/index.m3u8
 http://45.5.118.152:8000/play/a08m/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",CLARO SPORT
 http://45.5.118.152:8000/play/a08u/index.m3u8
+#EXTINF:-1 group-title="TV | MIS CANALES HD",ESTRELLA TV
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TV | MIS CANALES HD",iCarly
+https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8
+
