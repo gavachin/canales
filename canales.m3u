@@ -90,7 +90,7 @@ http://190.60.37.154:45000/play/a03n/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",TELEMUNDO INTERNACIONAL
 http://190.60.37.154:45000/play/a03p/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",Las estrellas 2
-http://190.60.37.154:45000/play/a03m/index.m3u8
+http://45.5.118.152:8000/play/a08a/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",National Geographic
 http://190.60.37.154:45000/play/a05n/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",ESPN
@@ -129,5 +129,9 @@ http://179.1.199.50:9000/play/a00s/index.m3u8
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",LAS ESTRELLAS MX
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1 group-title="TV | MIS CANALES HD",TUDN
+http://45.5.118.152:8000/play/a08f/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",AZTECA UNO
-https://us-b7-i-e-fn1.cdn.mdstrm.com/live-stream-secure/67da2951a9abb4cba6221759/media_1500_20261116T152945_03358.ts?aid=5fea09a071a9945deebf5f7c&dnt=true&dual_render=1&access_token=FLbNlgKO7QcpseCZZOKbhUlvCxl2Q64VkFCmKeE6xydeKsHIdh3nziDgKBXS2mCLnR3vssxWmrP&uid=8cG0CjVHRLayoRPrEyi9V2ftGJffF5Hu&sid=lSc6bzhXZCFT8ctr4mZ4ohzLIlAtMgAO&pid=ykqrLEHUjLIMyICRTJQHS6mZ7KnCn7sl&ref=envivo.tvazteca.com&ext_pb=0&adInsertionGoogleStreamId=5f72e261-ed08-4d35-8568-d59b056340a4%3ACHS&CMCD=cid%3D%2267da2951a9abb4cba6221759%22%2Cmtp%3D56200%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22ykqrLEHUjLIMyICRTJQHS6mZ7KnCn7sl%22%2Csu&es=us-b7-i-e-fn1.cdn.mdstrm.com&ote=1794927424059&ot=b0cpE7CrfIE67A1LWQSWaw&proto=https&pz=us.m3u8
+http://45.5.118.152:8000/play/a08m/index.m3u8
+#EXTINF:-1 group-title="TV | MIS CANALES HD",CLARO SPORT
+http://45.5.118.152:8000/play/a08u/index.m3u8
