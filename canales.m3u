@@ -104,7 +104,7 @@ http://181.78.8.199:8000/play/a0as/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",A&E
 http://138.121.15.230:9002/A&E/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",FX
-http://138.121.15.230:9002/FX/index.m3u8
+http://181.119.215.61:8000/play/a0gw/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",SPACE
 http://45.171.64.30:6060/play/a04n/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",TNT
@@ -123,7 +123,7 @@ http://179.1.199.50:9000/play/a00g/index.m3u8
 http://179.1.199.50:9000/play/a00h/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",MTV HD
 http://179.1.199.50:9000/play/a00i/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD"USA HD
+#EXTINF:-1 group-title="TV | MIS CANALES HD",USA HD
 http://179.1.199.50:9000/play/a00r/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES", DKs HD
 http://179.1.199.50:9000/play/a00s/index.m3u8
@@ -132,19 +132,21 @@ http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",P
 http://181.119.215.61:8000/play/a02t/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",V
-http://181.119.215.61:8000/play/a02u/71629433.m3u8
+http://181.119.215.61:8000/play/a02u/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",LAS ESTRELLAS MX
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",TUDN
+#EXTINF:-1 group-title="TV | DEPORTES HD",TUDN
 http://45.5.118.152:8000/play/a08f/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",AZTECA UNO
 http://45.5.118.152:8000/play/a08m/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",CLARO SPORT
+#EXTINF:-1 group-title="TV | DEPORTES HD",CLARO SPORT
 http://181.119.215.61:8000/play/a07o/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",CLARO SPORT 2
-http://181.119.215.61:8000/play/a07p/82162237.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",CLARO SPORT 3
-http://181.119.215.61:8000/play/a07i/70304421.m3u8
+#EXTINF:-1 group-title="TV | DEPORTES HD",CLARO SPORT 2
+http://181.119.215.61:8000/play/a07p/index.m3u8
+#EXTINF:-1 group-title="TV | DEPORTES HD",CLARO SPORT 3
+http://181.119.215.61:8000/play/a07i/index.m3u8
+#EXTINF:-1 group-title="TV | DEPORTES HD",FOX SPORT
+http://181.119.215.61:8000/play/a02v/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",ESTRELLA TV
 https://estrellatv-oando.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",iCarly
