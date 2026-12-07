@@ -31,13 +31,38 @@ http://181.78.8.199:8000/play/a0ab/index.m3u8
 http://181.78.8.199:8000/play/a0cb/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",GOLDEN
 http://181.78.8.199:8000/play/a0cj/index.m3u8
+#EXTINF:-1 group-title="TV | CABLE HD",SONY MOVIES
+http://181.78.8.199:8000/play/a0af/index.m3u8
+#EXTINF:-1 group-title="TV | CABLE HD",WARNER
+http://190.60.37.154:45000/play/a03e/index.m3u8
+#EXTINF:-1 group-title="TV | CABLE HD",HBO FAMILY
+http://181.119.215.61:8000/play/a0l5/index.m3u8
+#EXTINF:-1 group-title="TV | CABLE HD",HBO XTREME
+http://181.119.215.61:8000/play/a0l6/index.m3u8
+#EXTINF:-1 group-title="TV | CABLE HD",HBO2
+http://190.60.37.154:45000/play/a052/index.m3u8
+#EXTINF:-1 group-title="TV | CABLE HD",HBO
+http://181.119.215.61:8000/play/a0l2/index.m3u8
+#EXTINF:-1 group-title="TV | CABLE HD",HBO +
+http://181.119.215.61:8000/play/a0l4/index.m3u8
+#EXTINF:-1 group-title="TV | CABLE HD",UNIVERSAL CHANEL HD
+http://179.1.199.50:9000/play/a00g/index.m3u8
+
+#EXTINF:-1 group-title="TV | DEPORTES HD",CLARO SPORT
+http://181.119.215.61:8000/play/a07o/index.m3u8
+#EXTINF:-1 group-title="TV | DEPORTES HD",CLARO SPORT 2
+http://181.119.215.61:8000/play/a07p/index.m3u8
+#EXTINF:-1 group-title="TV | DEPORTES HD",CLARO SPORT 3
+http://181.119.215.61:8000/play/a07i/index.m3u8
+#EXTINF:-1 group-title="TV | DEPORTES HD",FOX SPORT
+http://181.119.215.61:8000/play/a02v/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",HISTORY 2
 http://181.78.8.199:8000/play/a0ag/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",TELENOVELAS
 http://181.78.8.199:8000/play/a0ak/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",HISTORY
 http://181.78.8.199:8000/play/a0an/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",DISTRITO COMEDIA
+#EXTINF:-1 group-title="TV | CABLE HD",DISTRITO COMEDIA
 http://181.78.8.199:8000/play/a0g8/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",BANDAMAX
 http://181.78.8.199:8000/play/a0g9/index.m3u8
@@ -57,41 +82,35 @@ http://181.78.8.199:8000/play/a0cs/index.m3u8
 http://181.78.8.199:8000/play/a0c4/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",STAR
 http://181.78.8.199:8000/play/a0c9/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",ESPN
+#EXTINF:-1 group-title="TV | DEPORTES HD",ESPN
 http://190.60.37.154:45000/play/a03i/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",ESPN 2
+#EXTINF:-1 group-title="TV | DEPORTES HD",ESPN 2
 http://190.60.37.154:45000/play/a039/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",ESPN 3
+#EXTINF:-1 group-title="TV | DEPORTES HD",ESPN 3
 http://190.60.37.154:45000/play/a04u/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",ESPN 4
+#EXTINF:-1 group-title="TV | DEPORTES HD",ESPN 4
 http://190.60.37.154:45000/play/a046/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",ESPN CO
+#EXTINF:-1 group-title="TV | DEPORTES HD",ESPN CO
 http://190.60.37.154:45000/play/a04f/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",FX2
 http://190.60.37.154:45000/play/a05e/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",ESPN 7
+#EXTINF:-1 group-title="TV | DEPORTES HD",ESPN 7
 http://190.60.37.154:45000/play/a03n/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",ESPN 6
+#EXTINF:-1 group-title="TV | DEPORTES HD",ESPN 6
 http://190.60.37.154:45000/play/a03o/index.m3u8
-
-
-#EXTINF:-1 group-title="TV | CABLE HD",SONY MOVIES
-http://181.78.8.199:8000/play/a0af/index.m3u8
-#EXTINF:-1 group-title="TV | CABLE HD",WARNER
-http://190.60.37.154:45000/play/a03e/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",DisnepJR
 http://190.60.37.154:45000/play/a03a/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",DisnepChannel
 http://190.60.37.154:45000/play/a03b/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES",Espn
+#EXTINF:-1 group-title="TV | DEPORTES HD",Espn
 http://190.60.37.154:45000/play/a03i/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES",ESPN 6
+#EXTINF:-1 group-title="TV | DEPORTES HD",ESPN 6
 http://190.60.37.154:45000/play/a03o/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES",ESPN 7
+#EXTINF:-1 group-title="TV | DEPORTES HD",ESPN 7
 http://190.60.37.154:45000/play/a03n/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",TELEMUNDO INTERNACIONAL
 http://190.60.37.154:45000/play/a03p/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES",Las estrellas 2
+#EXTINF:-1 group-title="TV | CABLE HD",Las estrellas 2
 http://45.5.118.152:8000/play/a08a/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",National Geographic
 http://190.60.37.154:45000/play/a05n/index.m3u8
@@ -109,18 +128,6 @@ http://181.119.215.61:8000/play/a0gw/index.m3u8
 http://45.171.64.30:6060/play/a04n/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",TNT
 http://138.121.15.230:9002/TNT/index.m3u8
-#EXTINF:-1 group-title="TV | CABLE HD",HBO FAMILY
-http://181.119.215.61:8000/play/a0l5/index.m3u8
-#EXTINF:-1 group-title="TV | CABLE HD",HBO XTREME
-http://181.119.215.61:8000/play/a0l6/index.m3u8
-#EXTINF:-1 group-title="TV | CABLE HD",HBO2
-http://190.60.37.154:45000/play/a052/index.m3u8
-#EXTINF:-1 group-title="TV | CABLE HD",HBO
-http://181.119.215.61:8000/play/a0l2/index.m3u8
-#EXTINF:-1 group-title="TV | CABLE HD",HBO +
-http://181.119.215.61:8000/play/a0l4/index.m3u8
-#EXTINF:-1 group-title="TV | CABLE HD",UNIVERSAL CHANEL HD
-http://179.1.199.50:9000/play/a00g/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",Discovery SCENCE HD
 http://179.1.199.50:9000/play/a00h/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",MTV HD
@@ -129,28 +136,20 @@ http://179.1.199.50:9000/play/a00i/index.m3u8
 http://179.1.199.50:9000/play/a00r/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES", DKs HD
 http://179.1.199.50:9000/play/a00s/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES", COMEDY-CENTRAL
+#EXTINF:-1 group-title="TV | CABLE HD", COMEDY-CENTRAL
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",P
 http://181.119.215.61:8000/play/a02t/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES",V
 http://181.119.215.61:8000/play/a02u/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",LAS ESTRELLAS MX
+#EXTINF:-1 group-title="TV | CABLE HD",LAS ESTRELLAS MX
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:-1 group-title="TV | DEPORTES HD",TUDN
 http://45.5.118.152:8000/play/a08f/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",AZTECA UNO
+#EXTINF:-1 group-title="TV | CABLE HD",AZTECA UNO
 http://45.5.118.152:8000/play/a08m/index.m3u8
-#EXTINF:-1 group-title="TV | DEPORTES HD",CLARO SPORT
-http://181.119.215.61:8000/play/a07o/index.m3u8
-#EXTINF:-1 group-title="TV | DEPORTES HD",CLARO SPORT 2
-http://181.119.215.61:8000/play/a07p/index.m3u8
-#EXTINF:-1 group-title="TV | DEPORTES HD",CLARO SPORT 3
-http://181.119.215.61:8000/play/a07i/index.m3u8
-#EXTINF:-1 group-title="TV | DEPORTES HD",FOX SPORT
-http://181.119.215.61:8000/play/a02v/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",ESTRELLA TV
+#EXTINF:-1 group-title="TV | CABLE HD",ESTRELLA TV
 https://estrellatv-oando.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",iCarly
+#EXTINF:-1 group-title="TV | CABLE HD",iCarly
 https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8
 
