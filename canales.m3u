@@ -5,38 +5,32 @@ http://45.5.118.152:8000/play/a06g/index.m3u8
 http://187.245.231.226:8000/play/a0uz/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",CANAL 5 HD
 http://45.5.118.152:8000/play/a03i/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",EL CHAVO
-https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",STUDIO UNIVERSAL
 http://181.78.8.199:8000/play/a0ce/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",TELEMUNDO INTERNACIONAL
 http://181.78.8.199:8000/play/a0cg/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES",CNN HD
-http://179.1.199.50:9000/play/a00t/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES",HBO 2 HD
-http://179.1.199.50:9000/play/a00v/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",GOLDEN PREMIER 2
 http://200.57.28.141:8540/play/a0lo/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",GOLDEN PREMIER
 http://200.57.28.141:8540/play/a0ln
 #EXTINF:-1 group-title="TV | CABLE HD",SPACE HD
-http://190.60.37.154:45000/play/a04o/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",CARACOL TV
-http://181.78.8.199:8000/play/a0jz/index.m3u8
+http://181.225.96.99:8000/play/a074/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",CINEMAX
-http://190.60.37.154:45000/play/a04l/index.m3u8
+http://181.225.96.99:8000/play/a05p/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",SONY
-http://190.60.37.154:45000/play/a04m/index.m3u8
+http://181.225.96.99:8000/play/a070/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",TURBO
 http://181.78.8.199:8000/play/a0ci/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",TNT HD
-http://179.1.199.50:9000/play/a039/index.m3u8
+http://181.225.96.99:8000/play/a06x/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",DE PELICULA
 http://138.121.15.230:9002/DEPELICULA/index.m3u8
-#EXTINF:-1 group-title="TV | MIS CANALES HD",UNIVISION
-http://181.78.8.199:8000/play/a0av/index.m3u8
 #EXTINF:-1 group-title="TV | CABLE HD",EDGE
 http://181.78.8.199:8000/play/a0ab/index.m3u8
+#EXTINF:-1 group-title="TV | CABLE HD",WARNER HD
+http://181.78.8.199:8000/play/a0cb/index.m3u8
+#EXTINF:-1 group-title="TV | CABLE HD",GOLDEN
+http://181.78.8.199:8000/play/a0cj/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",HISTORY 2
 http://181.78.8.199:8000/play/a0ag/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",TELENOVELAS
@@ -47,10 +41,16 @@ http://181.78.8.199:8000/play/a0an/index.m3u8
 http://181.78.8.199:8000/play/a0g8/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",BANDAMAX
 http://181.78.8.199:8000/play/a0g9/index.m3u8
-#EXTINF:-1 group-title="TV | CABLE HD",WARNER HD
-http://181.78.8.199:8000/play/a0cb/index.m3u8
-#EXTINF:-1 group-title="TV | CABLE HD",GOLDEN
-http://181.78.8.199:8000/play/a0cj/index.m3u8
+#EXTINF:-1 group-title="TV | MIS CANALES HD",UNIVISION
+http://181.78.8.199:8000/play/a0av/index.m3u8
+#EXTINF:-1 group-title="TV | MIS CANALES HD",CARACOL TV
+http://181.78.8.199:8000/play/a0jz/index.m3u8
+#EXTINF:-1 group-title="TV | MIS CANALES HD",EL CHAVO
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+#EXTINF:-1 group-title="TV | MIS CANALES",CNN HD
+http://179.1.199.50:9000/play/a00t/index.m3u8
+#EXTINF:-1 group-title="TV | MIS CANALES",HBO 2 HD
+http://179.1.199.50:9000/play/a00v/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",ADULT SWIM
 http://181.78.8.199:8000/play/a0cs/index.m3u8
 #EXTINF:-1 group-title="TV | MIS CANALES HD",DISCOVERY
